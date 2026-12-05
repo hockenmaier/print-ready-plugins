@@ -27,6 +27,6 @@ node scripts/validate.mjs
 node scripts/package.mjs
 ```
 
-ZIP inspection checks actual archive entries and bytes. Claude's official CLI validates each Claude manifest. Gemini CLI installs directly from the repository. See [Gemini testing](gemini-testing.md) and [Claude testing](claude-testing.md) for actual host checks. A validated ZIP or gallery listing does not prove rendering, sign-in or viewer delivery.
+ZIP inspection checks actual archive entries and bytes. Claude's official CLI validates each Claude manifest. CI uses the pinned official Gemini CLI to install both the root production extension and plugins/gemini-dev, then lists the installed extensions. See [Gemini testing](gemini-testing.md) and [Claude testing](claude-testing.md) for actual host checks. A validated ZIP or gallery listing does not prove rendering, sign-in or viewer delivery.
 
 Gemini's gallery discovers public GitHub repositories with topic `gemini-cli-extension` and a valid root `gemini-extension.json`. Its documented crawler runs daily. Keep direct installation available whether or not indexing has completed. Publishing this repository does not submit to Claude's official directory or change the existing ChatGPT listing.
