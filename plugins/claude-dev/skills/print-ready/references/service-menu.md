@@ -1,6 +1,6 @@
 # Print Ready service menu
 
-Version 0.7.52. This is the tool menu advertised by the running MCP server.
+Version 0.7.53. This is the tool menu advertised by the running MCP server.
 
 All tool calls use POST /mcp with JSON-RPC method tools/call and params.name plus params.arguments.
 GET /tools returns the same descriptions, input schemas and annotations as MCP tools/list. GET /menu returns this readable reference.
