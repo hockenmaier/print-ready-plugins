@@ -44,6 +44,8 @@ For ordinary CAD parts, image generation is optional.
 - Internal joints may need a cross-section. The service has no cross-section camera. When useful, submit a separate, clearly named cutaway SCAD variant while keeping the full model intact.
 - **Offer fit samples when they save substantial print time or material.** Make the smallest sample that reproduces the mating geometry at the same dimensions. Provide the full model alongside it. When the full part is quick and inexpensive to print, use the full part for the fit test.
 
+For a rotating joint, see the optional [hinge reference](../hinges/SKILL.md) or call `get_hinges_skill`. Use captive conical pins for a forgiving hardware-free print or a through-bolt with bridged bores when the hinge needs less play.
+
 ## Text and separate color bodies
 
 - Text flush, not raised: engrave a 0.8 mm trench and use a separate filler body when a flush inlay suits the request.

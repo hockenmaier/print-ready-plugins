@@ -1,6 +1,6 @@
 # Print Ready service menu
 
-Version 0.7.52. This is the tool menu advertised by the running MCP server.
+Version 0.7.54. This is the tool menu advertised by the running MCP server.
 
 All tool calls use POST /mcp with JSON-RPC method tools/call and params.name plus params.arguments.
 GET /tools returns the same descriptions, input schemas and annotations as MCP tools/list. GET /menu returns this readable reference.
@@ -26,7 +26,7 @@ The sheet is automatic at model creation, not a render_view choice. Resolution, 
 
 ## Modeling references
 
-get_print_ready_skill, get_colored_reliefs_skill, get_openscad_cheatsheet, get_bosl2_cheatsheet and get_welcome_skill return the same authored skills packaged with the plugin. get_capabilities advertises them. These read-only tools do not open the welcome screen. Show the guide only on requested help.
+get_print_ready_skill, get_colored_reliefs_skill, get_hinges_skill, get_openscad_cheatsheet, get_bosl2_cheatsheet and get_welcome_skill return the same authored skills packaged with the plugin. get_capabilities advertises them. These read-only tools do not open the welcome screen. Show the guide only on requested help.
 
 ## Tools
 
@@ -90,6 +90,28 @@ Read the required ImageGen workflow and limited-palette prompt for signs, namepl
 
 Guest use is available; authenticated identity is used when supplied.
 Annotations: {"title":"Colored reliefs skill","readOnlyHint":true,"destructiveHint":false,"openWorldHint":false}
+
+| Parameter | Required | Description |
+| --- | --- | --- |
+| none | | No arguments. |
+
+Exact input schema:
+
+~~~json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}
+~~~
+
+### get_hinges_skill
+
+Read the optional support-free hinge reference. Use captive conical pins for a forgiving hardware-free print or the editable OpenSCAD through-bolt example when the joint needs less play.
+
+Guest use is available; authenticated identity is used when supplied.
+Annotations: {"title":"Hinge design reference","readOnlyHint":true,"destructiveHint":false,"openWorldHint":false}
 
 | Parameter | Required | Description |
 | --- | --- | --- |
